@@ -170,7 +170,7 @@ body.am .pub{display:none}
  <section id="compare"><div class="wrap"><div class="sec-h rv"><h2 data-i18n="nCmp"></h2><p data-i18n="cmpSub"></p></div><div id="cmpBox"></div></div></section>
  <section id="contact"><div class="wrap"><div class="sec-h rv"><h2 data-i18n="nCon"></h2><p data-i18n="conSub"></p></div>
   <div class="cgrid">
-   <div class="cc rv"><i class="big fa-solid fa-envelope" aria-hidden="true"></i><h4 data-i18n="email"></h4><p class="muted">info@radiostansiya.az</p><a class="btn" href="mailto:info@radiostansiya.az"><i class="fa-solid fa-paper-plane" aria-hidden="true"></i><span data-i18n="writeUs"></span></a></div>
+   <div class="cc rv"><i class="big fa-solid fa-envelope" aria-hidden="true"></i><h4 data-i18n="email"></h4><p class="muted">info@ratsitabaku.az</p><a class="btn" href="mailto:info@radiostansiya.az"><i class="fa-solid fa-paper-plane" aria-hidden="true"></i><span data-i18n="writeUs"></span></a></div>
    <div class="cc rv"><i class="big fa-solid fa-phone" aria-hidden="true"></i><h4 data-i18n="phone"></h4><p class="muted">+994709278737</p><a class="btn" href="tel:+994709278737"><i class="fa-solid fa-phone-volume" aria-hidden="true"></i><span data-i18n="callUs"></span></a></div>
   </div></div></section>
 </div>
@@ -294,7 +294,7 @@ function openModal(id){
  $("#modal").innerHTML=`<button class="ib x" data-act="close" aria-label="${esc(t("close"))}"><i class="fa-solid fa-xmark" aria-hidden="true"></i></button>
  <div class="mg"><div><div class="mimg" id="mimg">${pic(m,m.brand+" "+m.name)}</div>${imgs.length>1?`<div class="thumbs">${imgs.map((u,i)=>`<button data-act="thumb" data-i="${i}" class="${i?"":"on"}" aria-label="${i+1}"><img src="${esc(u)}" alt="" loading="lazy"></button>`).join("")}</div>`:""}</div>
  <div><small class="muted">${esc(t("brand"))}: <b>${esc(m.brand)}</b> · <span class="badge">${esc(m.group.toUpperCase())}</span></small><h2 id="mTitle" style="margin:6px 0 10px">${esc(m.name)}</h2><p>${desc?esc(desc):`<span class="muted">${esc(t("noDesc"))}</span>`}</p>
- <div class="cta"><a class="btn" href="mailto:info@radiostansiya.az"><i class="fa-solid fa-envelope" aria-hidden="true"></i> info@radiostansiya.az</a><a class="btn ghost" href="tel:+994709278737"><i class="fa-solid fa-phone" aria-hidden="true"></i> +994709278737</a></div></div></div>
+ <div class="cta"><a class="btn" href="mailto:info@ratsiyabaku.az"><i class="fa-solid fa-envelope" aria-hidden="true"></i> info@ratsiyabaku.az</a><a class="btn ghost" href="tel:+994709278737"><i class="fa-solid fa-phone" aria-hidden="true"></i> +994709278737</a></div></div></div>
  <div class="mx"><h3>${esc(t("specs"))}</h3>${rows?`<div class="tbl-w"><table><tbody>${rows}</tbody></table></div>`:`<div class="empty">${esc(t("noSpecs"))}</div>`}${vid?`<h3>${esc(t("video"))}</h3>${vid}`:""}</div>`;
  $("#modal").dataset.imgs=JSON.stringify(imgs);$("#modal").dataset.id=id;
  $("#ov").classList.add("show");document.body.style.overflow="hidden";$("#modal .x").focus();
