@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ratsiyabaku.az — Radiostansiyalar</title>
+<meta name="description" content="ratsiyabaku.az — LTD və DMR radiostansiya modellərinin təqdimatı, texniki göstəriciləri, müqayisəsi və əlaqə məlumatları.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<style>
+:root{--bg:#F4F7FB;--card:#fff;--bg2:#E8EEF6;--tx:#14243A;--tx2:#64748B;--ac:#0891B2;--btn:#2563EB;--bd:#DCE4EE;--sh:0 6px 22px rgba(20,36,58,.08);--r:16px}
+:root[data-theme=dark]{--bg:#0B1220;--card:#111C2E;--bg2:#172438;--tx:#F1F5F9;--tx2:#94A3B8;--ac:#22D3EE;--btn:#2563EB;--bd:#26364B;--sh:0 8px 26px rgba(0,0,0,.35)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{font-family:'Open Sans',system-ui,sans-serif;background:var(--bg);color:var(--tx);line-height:1.55;overflow-x:hidden;transition:background .3s,color .3s}
+img,iframe,video{max-width:100%;display:block}
+button,input,select,textarea{font:inherit;color:inherit}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:3px solid var(--ac);outline-offset:2px}
+.wrap{max-width:1200px;margin:0 auto;padding:0 18px}
+header{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--card) 90%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--bd)}
+.hd{display:flex;align-items:center;gap:12px;min-height:66px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.15rem;white-space:nowrap}
+.logo i{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;color:#fff;background:linear-gradient(135deg,var(--btn),var(--ac));font-size:1.1rem}
+.logo span em{color:var(--ac);font-style:normal}
+nav{display:flex;gap:4px;margin-left:auto}
+nav a{padding:8px 13px;border-radius:10px;font-weight:600;font-size:.92rem;color:var(--tx2);transition:.2s}
+nav a:hover,nav a.on{background:var(--bg2);color:var(--tx)}
+.tools{display:flex;gap:8px;align-items:center}
+.ib{width:40px;height:40px;border-radius:10px;border:1px solid var(--bd);background:var(--card);cursor:pointer;display:grid;place-items:center;transition:.2s}
+.ib:hover{transform:translateY(-2px);border-color:var(--ac)}
+.lang{display:flex;border:1px solid var(--bd);border-radius:10px;overflow:hidden}
+.lang button{border:0;background:var(--card);padding:0 10px;height:38px;cursor:pointer;font-weight:700;font-size:.8rem;color:var(--tx2)}
+.lang button.on{background:var(--btn);color:#fff}
+#burger{display:none}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:11px 20px;border-radius:12px;border:0;background:var(--btn);color:#fff;font-weight:700;cursor:pointer;transition:.2s;font-size:.92rem}
+.btn:hover{transform:translateY(-2px);box-shadow:0 8px 18px rgba(37,99,235,.35)}
+.btn:active{transform:scale(.97)}
+.btn.ghost{background:transparent;color:var(--tx);border:1px solid var(--bd)}
+.btn.ghost:hover{box-shadow:none;border-color:var(--ac)}
+.btn.sm{padding:7px 12px;font-size:.82rem}
+.btn.danger{background:#dc2626}
+.btn:disabled{opacity:.5;pointer-events:none}
+section{padding:46px 0}
+.sec-h{margin-bottom:22px}
+.sec-h h2{font-size:clamp(1.4rem,3vw,2rem);font-weight:800}
+.sec-h p{color:var(--tx2)}
+.hero{padding:26px 0 10px}
+.vwrap{position:relative;width:100%;aspect-ratio:16/9;border-radius:22px;overflow:hidden;background:var(--bg2);border:1px solid var(--bd);box-shadow:var(--sh)}
+.vwrap iframe,.vwrap video,.vposter{position:absolute;inset:0;width:100%;height:100%;border:0}
+.vposter{object-fit:cover;background:linear-gradient(135deg,var(--bg2),var(--card))}
+.vfb{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:20px;color:var(--tx2);background:radial-gradient(circle at 30% 20%,color-mix(in srgb,var(--ac) 22%,transparent),transparent 60%),var(--bg2)}
+.vfb i{font-size:clamp(3rem,10vw,6rem);color:var(--ac);opacity:.7;display:block;margin-bottom:8px}
+.play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:84px;height:84px;border-radius:50%;border:0;background:var(--btn);color:#fff;font-size:1.8rem;cursor:pointer;box-shadow:0 0 0 10px rgba(37,99,235,.25);transition:.25s}
+.play:hover{transform:translate(-50%,-50%) scale(1.08)}
+.hero-t{margin-top:20px}
+.hero-t h1{font-size:clamp(1.5rem,3.6vw,2.4rem);font-weight:800;line-height:1.2}
+.hero-t p{color:var(--tx2);max-width:800px;margin-top:8px}
+.grp{margin-bottom:36px}
+.grp-h{display:flex;align-items:center;gap:12px;margin-bottom:14px;padding:14px 18px;border-radius:14px;background:var(--bg2);border-left:5px solid var(--ac)}
+.grp-h h3{font-size:1.25rem;font-weight:800}
+.grp-h small{color:var(--tx2);margin-left:auto}
+.badge{display:inline-block;padding:2px 10px;border-radius:99px;font-size:.72rem;font-weight:800;background:var(--ac);color:#06202a}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:var(--r);box-shadow:var(--sh);overflow:hidden;display:flex;flex-direction:column;transition:transform .25s,border-color .25s}
+.card:hover{transform:translateY(-5px);border-color:var(--ac)}
+.card .open{all:unset;cursor:pointer;display:block;flex:1}
+.card .open:focus-visible{outline:3px solid var(--ac);outline-offset:-3px}
+.pic{aspect-ratio:4/3;background:var(--bg2);display:grid;place-items:center;overflow:hidden}
+.pic img{width:100%;height:100%;object-fit:contain;padding:10px}
+.pic i{font-size:3.4rem;color:var(--tx2);opacity:.45}
+.cb{padding:14px 16px}
+.cb small{color:var(--ac);font-weight:800;text-transform:uppercase;letter-spacing:.8px;font-size:.72rem}
+.cb h4{font-size:1.05rem;font-weight:700;overflow-wrap:anywhere}
+.cf{padding:0 16px 14px;display:flex;gap:8px}
+.cmpb{flex:1}
+.cmpb.on{background:var(--ac);color:#06202a;border-color:var(--ac)}
+.empty{padding:34px;text-align:center;color:var(--tx2);background:var(--card);border:1px dashed var(--bd);border-radius:var(--r)}
+.tbl-w{overflow-x:auto;border:1px solid var(--bd);border-radius:var(--r);background:var(--card)}
+table{width:100%;border-collapse:collapse;min-width:460px}
+th,td{padding:11px 14px;text-align:left;border-bottom:1px solid var(--bd);vertical-align:top;overflow-wrap:anywhere}
+th{background:var(--bg2);font-weight:700}
+tr:last-child td{border-bottom:0}
+td:first-child{font-weight:600;color:var(--tx2);width:34%}
+.cmpbar{position:fixed;left:50%;bottom:16px;transform:translate(-50%,120px);background:var(--card);border:1px solid var(--ac);border-radius:14px;padding:10px 14px;display:flex;gap:10px;align-items:center;box-shadow:var(--sh);z-index:40;transition:.3s;max-width:94vw}
+.cmpbar.show{transform:translate(-50%,0)}
+.cgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.cc{background:var(--card);border:1px solid var(--bd);border-radius:var(--r);padding:22px}
+.cc i.big{font-size:1.6rem;color:var(--ac)}
+.cc h4{margin:8px 0 4px}
+.cc a.btn{margin-top:10px}
+footer{border-top:1px solid var(--bd);padding:24px 0;color:var(--tx2);text-align:center;font-size:.9rem}
+.overlay{position:fixed;inset:0;background:rgba(5,10,20,.7);z-index:80;display:none;align-items:center;justify-content:center;padding:14px}
+.overlay.show{display:flex}
+.modal{background:var(--card);border:1px solid var(--bd);border-radius:20px;width:min(900px,100%);max-height:92vh;overflow:auto;position:relative;animation:pop .25s}
+@keyframes pop{from{opacity:0;transform:translateY(16px) scale(.98)}}
+.modal .x{position:absolute;right:12px;top:12px;z-index:2}
+.mg{display:grid;grid-template-columns:1fr 1fr;gap:22px;padding:24px}
+.mimg{aspect-ratio:4/3;background:var(--bg2);border-radius:14px;display:grid;place-items:center;overflow:hidden}
+.mimg img{width:100%;height:100%;object-fit:contain;padding:10px}
+.mimg i{font-size:4rem;opacity:.4}
+.thumbs{display:flex;gap:8px;margin-top:8px;flex-wrap:wrap}
+.thumbs button{width:56px;height:46px;border:2px solid var(--bd);border-radius:8px;background:var(--bg2);padding:2px;cursor:pointer}
+.thumbs button.on{border-color:var(--ac)}
+.thumbs img{width:100%;height:100%;object-fit:contain}
+.mx{padding:0 24px 24px}
+.mx h3{margin:18px 0 8px}
+.cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+.muted{color:var(--tx2)}
+.toast{position:fixed;left:50%;top:80px;transform:translate(-50%,-30px);background:var(--tx);color:var(--bg);padding:10px 18px;border-radius:12px;opacity:0;pointer-events:none;transition:.3s;z-index:120;max-width:92vw}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.rv{opacity:0;transform:translateY(18px);transition:opacity .6s,transform .6s}
+.rv.in{opacity:1;transform:none}
+/* admin */
+#admin{display:none}
+body.am #admin{display:block}
+body.am .pub{display:none}
+.panel{background:var(--card);border:1px solid var(--bd);border-radius:var(--r);padding:20px;margin-bottom:18px}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+.tabs .btn.on{background:var(--ac);color:#06202a;border-color:var(--ac)}
+.fld{margin-bottom:12px}
+.fld label{display:block;font-size:.8rem;font-weight:700;color:var(--tx2);margin-bottom:4px}
+.fld input,.fld textarea,.fld select{width:100%;padding:9px 12px;border-radius:10px;border:1px solid var(--bd);background:var(--bg);}
+.fld textarea{min-height:70px;resize:vertical}
+.row2{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.arow{display:flex;gap:10px;align-items:center;padding:10px 0;border-bottom:1px solid var(--bd);flex-wrap:wrap}
+.arow:last-child{border:0}
+.arow .nm{flex:1;min-width:160px;overflow-wrap:anywhere}
+.arow .nm.off{opacity:.5}
+.spec{border:1px solid var(--bd);border-radius:12px;padding:12px;margin-bottom:10px;background:var(--bg)}
+.imgs{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:10px}
+.imgs div{width:110px;text-align:center;font-size:.72rem}
+.imgs img{width:110px;height:84px;object-fit:contain;background:var(--bg2);border-radius:8px}
+.dash{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+.dash button{padding:22px;text-align:left;cursor:pointer;border:1px solid var(--bd);border-radius:var(--r);background:var(--card);transition:.2s}
+.dash button:hover{transform:translateY(-3px);border-color:var(--ac)}
+.dash i{font-size:1.6rem;color:var(--ac)}
+.dash b{display:block;font-size:1.6rem}
+@media(max-width:860px){
+ #burger{display:grid}
+ nav{display:none;position:absolute;left:0;right:0;top:100%;flex-direction:column;background:var(--card);padding:10px 18px;border-bottom:1px solid var(--bd);margin:0}
+ nav.open{display:flex}
+ .tools{margin-left:auto}
+ .mg{grid-template-columns:1fr}
+ .logo span{font-size:1rem}
+}
+@media(max-width:480px){.grid{grid-template-columns:repeat(2,1fr);gap:12px}.cb{padding:10px}.cf{padding:0 10px 10px}.play{width:62px;height:62px;font-size:1.3rem}.lang button{padding:0 7px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<header><div class="wrap hd">
+ <a class="logo" href="#home" data-nav="home" aria-label="ratsiyabaku.az"><i class="fa-solid fa-tower-broadcast" aria-hidden="true"></i><span>ratsiya<em>baku</em>.az</span></a>
+ <nav id="nav" aria-label="Main">
+  <a href="#home" data-nav="home" data-i18n="nHome"></a><a href="#catalog" data-nav="catalog" data-i18n="nCat"></a><a href="#compare" data-nav="compare" data-i18n="nCmp"></a><a href="#contact" data-nav="contact" data-i18n="nCon"></a>
+ </nav>
+ <div class="tools">
+  <div class="lang" role="group" aria-label="Language"><button data-lang="az">AZ</button><button data-lang="ru">RU</button><button data-lang="en">EN</button></div>
+  <button class="ib" id="themeBtn" data-i18n-aria="theme"><i class="fa-solid fa-moon" aria-hidden="true"></i></button>
+  <button class="ib" id="burger" data-i18n-aria="menu"><i class="fa-solid fa-bars" aria-hidden="true"></i></button>
+ </div>
+</div></header>
+
+<main>
+<div class="pub">
+ <section id="home" class="hero"><div class="wrap"><div class="vwrap" id="vwrap"></div><div class="hero-t" id="heroT"></div></div></section>
+ <section id="catalog"><div class="wrap"><div class="sec-h rv"><h2 data-i18n="nCat"></h2><p data-i18n="catSub"></p></div><div id="groups"></div></div></section>
+ <section id="compare"><div class="wrap"><div class="sec-h rv"><h2 data-i18n="nCmp"></h2><p data-i18n="cmpSub"></p></div><div id="cmpBox"></div></div></section>
+ <section id="contact"><div class="wrap"><div class="sec-h rv"><h2 data-i18n="nCon"></h2><p data-i18n="conSub"></p></div>
+  <div class="cgrid">
+   <div class="cc rv"><i class="big fa-solid fa-envelope" aria-hidden="true"></i><h4 data-i18n="email"></h4><p class="muted">info@radiostansiya.az</p><a class="btn" href="mailto:info@radiostansiya.az"><i class="fa-solid fa-paper-plane" aria-hidden="true"></i><span data-i18n="writeUs"></span></a></div>
+   <div class="cc rv"><i class="big fa-solid fa-phone" aria-hidden="true"></i><h4 data-i18n="phone"></h4><p class="muted">+994709278737</p><a class="btn" href="tel:+994709278737"><i class="fa-solid fa-phone-volume" aria-hidden="true"></i><span data-i18n="callUs"></span></a></div>
+  </div></div></section>
+</div>
+<div id="admin"><div class="wrap" style="padding-top:26px;padding-bottom:60px" id="admRoot"></div></div>
+</main>
+<footer><div class="wrap">© <span id="yr"></span> ratsiyabaku.az · <a href="#admin" id="admLink" style="opacity:.6"><i class="fa-solid fa-lock" aria-hidden="true"></i> <span data-i18n="admin"></span></a></div></footer>
+
+<div class="cmpbar" id="cmpbar"><span id="cmpTxt"></span><button class="btn sm" data-act="gocmp" data-i18n="nCmp"></button><button class="btn sm ghost" data-act="clrcmp" data-i18n="clear"></button></div>
+<div class="overlay" id="ov" role="dialog" aria-modal="true" aria-labelledby="mTitle"><div class="modal" id="modal"></div></div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="module">
+/* ============ TRANSLATIONS: [az, ru, en] ============ */
+const T={
+nHome:["Ana səhifə","Главная","Home"],nCat:["Kataloq","Каталог","Catalog"],nCmp:["Müqayisə","Сравнение","Compare"],nCon:["Əlaqə","Контакты","Contact"],
+theme:["Gecə/gündüz rejimi","Ночной/дневной режим","Dark/light mode"],menu:["Menyu","Меню","Menu"],
+catSub:["LTD və DMR texnologiya qrupları üzrə radiostansiya modelləri","Модели раций по группам технологий LTD и DMR","Radio models grouped by LTD and DMR technology"],
+cmpSub:["Ən azı 3 modeli seçib texniki göstəriciləri yan-yana müqayisə edin (maks. 4)","Выберите минимум 3 модели и сравните характеристики рядом (макс. 4)","Pick at least 3 models and compare specifications side by side (max 4)"],
+conSub:["Əlavə məlumat üçün bizimlə əlaqə saxlayın","Свяжитесь с нами для получения дополнительной информации","Get in touch for more information"],
+email:["E-poçt","Эл. почта","Email"],phone:["Telefon","Телефон","Phone"],writeUs:["Yazın","Написать","Write to us"],callUs:["Zəng edin","Позвонить","Call us"],
+admin:["Admin","Админ","Admin"],clear:["Təmizlə","Очистить","Clear"],
+heroTitle:["Radiostansiya modelləri və texniki məlumat","Модели раций и технические данные","Radio models and technical information"],
+heroDesc:["LTD və DMR radiostansiyalarının təqdimatı, texniki göstəriciləri və müqayisəsi.","Презентация раций LTD и DMR, их характеристики и сравнение.","Presentation, specifications and comparison of LTD and DMR radios."],
+play:["Videonu oynat","Воспроизвести видео","Play video"],noVideo:["Təqdimat videosu tezliklə əlavə olunacaq","Презентационное видео скоро появится","Presentation video coming soon"],
+ltdD:["Caltta LTD modelləri","Модели Caltta LTD","Caltta LTD models"],dmrD:["DMR modelləri","Модели DMR","DMR models"],
+brand:["Brend","Бренд","Brand"],model:["Model","Модель","Model"],group:["Texnologiya qrupu","Группа технологий","Technology group"],
+details:["Ətraflı","Подробнее","Details"],addCmp:["Müqayisə","Сравнить","Compare"],inCmp:["Seçilib","Выбрано","Selected"],
+specs:["Texniki göstəricilər","Технические характеристики","Specifications"],noSpecs:["Texniki göstəricilər təsdiqlənməyib","Технические характеристики не подтверждены","Specifications not confirmed"],
+noDesc:["Təsvir təsdiqlənməyib","Описание не подтверждено","Description not confirmed"],noTr:["Bu dildə tərcümə yoxdur","Перевод на этот язык отсутствует","No translation in this language"],
+video:["Video","Видео","Video"],close:["Bağla","Закрыть","Close"],noModels:["Bu qrupda aktiv model yoxdur","В этой группе нет активных моделей","No active models in this group"],
+cmpMax:["Maksimum 4 model seçmək olar","Можно выбрать максимум 4 модели","You can select up to 4 models"],
+cmpNeed:["Müqayisə üçün ən azı 3 model seçin","Выберите минимум 3 модели для сравнения","Select at least 3 models to compare"],
+cmpEmpty:["Hələ model seçilməyib. Kataloqdan modelləri seçin.","Модели пока не выбраны. Выберите модели в каталоге.","No models selected yet. Choose models in the catalog."],
+sel:["seçilib","выбрано","selected"],
+/* admin */
+aLogin:["Admin girişi","Вход администратора","Admin login"],aMail:["E-poçt","Эл. почта","Email"],aPass:["Parol","Пароль","Password"],aIn:["Daxil ol","Войти","Sign in"],aOut:["Çıxış","Выход","Sign out"],
+aDash:["Dashboard","Панель","Dashboard"],aHero:["Ana səhifə videosu","Видео главной","Home video"],aModels:["Modellər","Модели","Models"],aSite:["Sayta bax","На сайт","View site"],
+aNoAcc:["Bu hesabın admin icazəsi yoxdur (Firestore: admins/UID sənədi lazımdır).","У этой учётной записи нет прав администратора (нужен документ admins/UID).","This account has no admin permission (admins/UID document required)."],
+aNoFb:["Firebase yüklənmədi. İnternet və konfiqurasiyanı yoxlayın.","Firebase не загружен. Проверьте интернет и конфигурацию.","Firebase failed to load. Check connection and config."],
+aNew:["Yeni model","Новая модель","New model"],aEdit:["Redaktə","Изменить","Edit"],aDel:["Sil","Удалить","Delete"],aSave:["Yadda saxla","Сохранить","Save"],aCancel:["Ləğv et","Отмена","Cancel"],
+aActive:["Aktiv","Активна","Active"],aOrder:["Sıra","Порядок","Order"],aDesc:["Təsvir","Описание","Description"],aSrc:["Məlumat mənbəyi / istinad linki (saytda göstərilmir)","Источник данных / ссылка (не показывается на сайте)","Data source / reference link (not shown on site)"],
+aVid:["Video URL (YouTube və ya birbaşa fayl)","URL видео (YouTube или файл)","Video URL (YouTube or direct file)"],aImgs:["Şəkillər (birinci = əsas)","Изображения (первое = основное)","Images (first = main)"],
+aUp:["Şəkil yüklə","Загрузить изображение","Upload image"],aImgUrl:["Şəkil URL əlavə et","Добавить URL изображения","Add image URL"],aAdd:["Əlavə et","Добавить","Add"],aMain:["Əsas et","Сделать основным","Make main"],
+aSpecs:["Texniki göstəricilər","Технические характеристики","Specifications"],aAddSpec:["Göstərici əlavə et","Добавить параметр","Add specification"],aSName:["Göstərici adı","Название параметра","Spec name"],aSVal:["Dəyər","Значение","Value"],
+aSaved:["Yadda saxlandı","Сохранено","Saved"],aDeleted:["Silindi","Удалено","Deleted"],aConfirm:["Silinsin?","Удалить?","Delete?"],aNeed:["Brend və model adı vacibdir","Бренд и название модели обязательны","Brand and model name are required"],
+aSeed:["Başlanğıc 11 modeli bazaya yüklə","Загрузить 11 начальных моделей в базу","Load the initial 11 models into the database"],aSeeded:["Modellər yükləndi","Модели загружены","Models loaded"],
+aVUrl:["Video URL","URL видео","Video URL"],aPoster:["Poster şəkli","Постер","Poster image"],aTitle:["Başlıq","Заголовок","Title"],aResetHero:["Videonu sil","Удалить видео","Delete video"],
+aUploading:["Yüklənir...","Загрузка...","Uploading..."],aErr:["Xəta baş verdi","Произошла ошибка","An error occurred"],aDenied:["İcazə yoxdur","Нет доступа","Permission denied"],aBadCred:["E-poçt və ya parol səhvdir","Неверная почта или пароль","Wrong email or password"],
+aBadUrl:["Yalnız http(s) linklərə icazə verilir","Разрешены только http(s) ссылки","Only http(s) links are allowed"],aLoadDb:["Bazada model yoxdur — saytda ilkin siyahı göstərilir.","В базе нет моделей — на сайте показан начальный список.","No models in database — site shows the initial list."],
+aMoveUp:["Yuxarı","Вверх","Move up"],aMoveDn:["Aşağı","Вниз","Move down"],aMain2:["Əsas","Основное","Main"],aRm:["Sil","Убрать","Remove"],aStat:["Aktiv modellər","Активные модели","Active models"],aTot:["Cəmi model","Всего моделей","Total models"],
+aOnOff:["Aktiv/deaktiv","Вкл/выкл","Toggle active"]};
+const LI={az:0,ru:1,en:2},LANGS=["az","ru","en"];
+const FB={apiKey:"AIzaSyAIDtZv4Wv4ilur8s8gF0Z0Tt0j5Tm8O0k",authDomain:"ratsiya-baku.firebaseapp.com",projectId:"ratsiya-baku",storageBucket:"ratsiya-baku.firebasestorage.app",messagingSenderId:"190510082491",appId:"1:190510082491:web:27541998f54fdef9c7bc9e",measurementId:"G-0GRS6FNL3M"};
+const DEF=[["Hytera","BD555","dmr"],["Hytera","PD685","dmr"],["Caltta","E690","ltd"],["Caltta","G280","ltd"],["Motorola","T82","dmr"],["Motorola","T62","dmr"],["Motorola","DP1400","dmr"],["Motorola","R2","dmr"],["Motorola","XT420","dmr"],["Motorola","DP4800","dmr"],["Baofeng","888s","dmr"]];
+const mkDef=()=>DEF.map(([b,n,g],i)=>({id:(b+"-"+n).toLowerCase(),brand:b,name:n,group:g,order:(i+1)*10,active:true,desc:{az:"",ru:"",en:""},images:[],specs:[],video:"",source:""}));
+/* ============ STATE & HELPERS ============ */
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const esc=s=>String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const ld=(k,d)=>{try{return localStorage.getItem(k)||d}catch(e){return d}};const sv=(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}};
+const S={lang:LANGS.includes(ld("rb_lang","az"))?ld("rb_lang","az"):"az",theme:ld("rb_theme","dark")==="light"?"light":"dark",models:mkDef(),dbCount:0,hero:null,cmp:[],user:null,isAdmin:false,fb:null,tab:"dash",edit:null,heroEdit:null,fbErr:null};
+const t=k=>(T[k]||[k,k,k])[LI[S.lang]];
+const tr=o=>(o&&typeof o==="object"&&o[S.lang])||"";
+const safeUrl=u=>{try{const x=new URL(String(u).trim());return(x.protocol==="https:"||x.protocol==="http:")?x.href:""}catch(e){return""}};
+function toast(m){const e=$("#toast");e.textContent=m;e.classList.add("show");clearTimeout(toast.i);toast.i=setTimeout(()=>e.classList.remove("show"),2800)}
+function ytId(u){try{const x=new URL(u),h=x.hostname.replace("www.","");if(h==="youtu.be")return x.pathname.slice(1);if(h.endsWith("youtube.com")){if(x.pathname==="/watch")return x.searchParams.get("v");const m=x.pathname.match(/^\/(embed|shorts|live)\/([\w-]+)/);if(m)return m[2]}}catch(e){}return null}
+const ID_OK=/^[\w-]{6,20}$/;
+function videoEl(url,poster,title){ // returns element HTML with click-to-play (no autoplay)
+  const u=safeUrl(url);if(!u)return"";
+  const p=safeUrl(poster);
+  return `<div class="vwrap" data-vurl="${esc(u)}">${p?`<img class="vposter" src="${esc(p)}" alt="${esc(title||"")}" loading="lazy">`:`<div class="vfb"><i class="fa-solid fa-tower-broadcast" aria-hidden="true"></i></div>`}<button class="play" data-act="play" aria-label="${esc(t("play"))}"><i class="fa-solid fa-play" aria-hidden="true"></i></button></div>`}
+function startVideo(w){const u=w.dataset.vurl,id=ytId(u);
+  if(id&&ID_OK.test(id))w.innerHTML=`<iframe src="https://www.youtube-nocookie.com/embed/${esc(id)}?autoplay=1&rel=0" title="video" allow="autoplay;encrypted-media;fullscreen" allowfullscreen></iframe>`;
+  else{w.innerHTML=`<video controls autoplay playsinline src="${esc(u)}"></video>`;const v=w.querySelector("video");v.onerror=()=>{w.innerHTML=`<div class="vfb"><div><i class="fa-solid fa-triangle-exclamation" aria-hidden="true"></i>${esc(t("noVideo"))}</div></div>`}}}
+const imgOf=m=>safeUrl((m.images||[])[0]);
+const pic=(m,alt)=>{const u=imgOf(m);return u?`<img src="${esc(u)}" alt="${esc(alt)}" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('i'),{className:'fa-solid fa-walkie-talkie'}))">`:`<i class="fa-solid fa-walkie-talkie" aria-hidden="true"></i>`};
+const active=()=>S.models.filter(m=>m.active!==false).sort((a,b)=>(a.order||0)-(b.order||0));
+/* ============ RENDER: PUBLIC ============ */
+function applyStatic(){
+  document.documentElement.lang=S.lang;document.documentElement.dataset.theme=S.theme;
+  $$("[data-i18n]").forEach(e=>e.textContent=t(e.dataset.i18n));
+  $$("[data-i18n-aria]").forEach(e=>e.setAttribute("aria-label",t(e.dataset.i18nAria)));
+  $$("[data-lang]").forEach(b=>{b.classList.toggle("on",b.dataset.lang===S.lang);b.setAttribute("aria-pressed",b.dataset.lang===S.lang)});
+  $("#themeBtn i").className="fa-solid "+(S.theme==="dark"?"fa-sun":"fa-moon");
+}
+function renderHero(){
+  const h=S.hero||{},title=tr(h.title)||t("heroTitle"),desc=tr(h.desc)||t("heroDesc");
+  const v=videoEl(h.url,h.poster,title);
+  const wrap=$("#vwrap");
+  if(v){wrap.outerHTML=v.replace('class="vwrap"','class="vwrap" id="vwrap"')}
+  else{const p=safeUrl(h.poster);wrap.outerHTML=`<div class="vwrap" id="vwrap">${p?`<img class="vposter" src="${esc(p)}" alt="${esc(title)}">`:""}<div class="vfb" ${p?'style="background:rgba(0,0,0,.45);color:#fff"':""}><div><i class="fa-solid fa-tower-broadcast" aria-hidden="true"></i>${esc(t("noVideo"))}</div></div></div>`}
+  $("#heroT").innerHTML=`<h1>${esc(title)}</h1><p>${esc(desc)}</p>`;
+}
+function cardHTML(m){const sel=S.cmp.includes(m.id);
+ return `<article class="card rv"><button class="open" data-act="open" data-id="${esc(m.id)}" aria-label="${esc(m.brand+" "+m.name)} — ${esc(t("details"))}"><div class="pic">${pic(m,m.brand+" "+m.name)}</div><div class="cb"><small>${esc(m.brand)}</small><h4>${esc(m.name)}</h4></div></button><div class="cf"><button class="btn sm ghost cmpb ${sel?"on":""}" data-act="tcmp" data-id="${esc(m.id)}" aria-pressed="${sel}"><i class="fa-solid ${sel?"fa-check":"fa-scale-balanced"}" aria-hidden="true"></i> ${esc(sel?t("inCmp"):t("addCmp"))}</button></div></article>`}
+function renderCatalog(){
+ const L=active();
+ $("#groups").innerHTML=["ltd","dmr"].map(g=>{const l=L.filter(m=>m.group===g);
+  return `<div class="grp"><div class="grp-h rv"><span class="badge">${g.toUpperCase()}</span><h3>${esc(t(g+"D"))}</h3><small>${l.length}</small></div>${l.length?`<div class="grid">${l.map(cardHTML).join("")}</div>`:`<div class="empty">${esc(t("noModels"))}</div>`}</div>`}).join("");
+ observe();
+}
+function renderCmp(){
+ S.cmp=S.cmp.filter(id=>active().some(m=>m.id===id));
+ const n=S.cmp.length,bar=$("#cmpbar");$("#cmpTxt").textContent=n+" "+t("sel");bar.classList.toggle("show",n>0);
+ const box=$("#cmpBox");
+ if(!n){box.innerHTML=`<div class="empty">${esc(t("cmpEmpty"))}</div>`;return}
+ if(n<3){box.innerHTML=`<div class="empty">${esc(t("cmpNeed"))} (${n}/3)</div>`;return}
+ const ms=S.cmp.map(id=>active().find(m=>m.id===id)),keys=[],seen=new Set();
+ ms.forEach(m=>(m.specs||[]).forEach(s=>{const k=(tr(s.name)||tr({[S.lang]:s.name&&s.name.az})).trim().toLowerCase()||("#"+(s.name&&s.name.az||"").toLowerCase());if(k&&!seen.has(k)){seen.add(k);keys.push({k,label:tr(s.name)||t("noTr")})}}));
+ const val=(m,k)=>{const s=(m.specs||[]).find(s=>((tr(s.name)||"#"+(s.name&&s.name.az||"").toLowerCase()).trim().toLowerCase())===k);return s?(tr(s.val)||(s.val&&(s.val.az||s.val.en||s.val.ru))||"—"):"—"};
+ box.innerHTML=`<div class="tbl-w"><table><thead><tr><th>${esc(t("specs"))}</th>${ms.map(m=>`<th>${esc(m.brand)} ${esc(m.name)}<br><span class="badge">${esc(m.group.toUpperCase())}</span></th>`).join("")}</tr></thead><tbody>${keys.length?keys.map(x=>`<tr><td>${esc(x.label)}</td>${ms.map(m=>`<td>${esc(val(m,x.k))}</td>`).join("")}</tr>`).join(""):`<tr><td colspan="${ms.length+1}" class="muted">${esc(t("noSpecs"))}</td></tr>`}</tbody></table></div>`;
+}
+let lastFocus=null;
+function openModal(id){
+ const m=active().find(x=>x.id===id);if(!m)return;lastFocus=document.activeElement;
+ const imgs=(m.images||[]).map(safeUrl).filter(Boolean),desc=tr(m.desc),
+ rows=(m.specs||[]).map(s=>`<tr><td>${esc(tr(s.name)||t("noTr"))}</td><td>${esc(tr(s.val)||(s.val&&(s.val.az||s.val.en||s.val.ru))||"—")}</td></tr>`).join(""),
+ vid=safeUrl(m.video)?videoEl(m.video,imgs[0],m.name):"";
+ $("#modal").innerHTML=`<button class="ib x" data-act="close" aria-label="${esc(t("close"))}"><i class="fa-solid fa-xmark" aria-hidden="true"></i></button>
+ <div class="mg"><div><div class="mimg" id="mimg">${pic(m,m.brand+" "+m.name)}</div>${imgs.length>1?`<div class="thumbs">${imgs.map((u,i)=>`<button data-act="thumb" data-i="${i}" class="${i?"":"on"}" aria-label="${i+1}"><img src="${esc(u)}" alt="" loading="lazy"></button>`).join("")}</div>`:""}</div>
+ <div><small class="muted">${esc(t("brand"))}: <b>${esc(m.brand)}</b> · <span class="badge">${esc(m.group.toUpperCase())}</span></small><h2 id="mTitle" style="margin:6px 0 10px">${esc(m.name)}</h2><p>${desc?esc(desc):`<span class="muted">${esc(t("noDesc"))}</span>`}</p>
+ <div class="cta"><a class="btn" href="mailto:info@radiostansiya.az"><i class="fa-solid fa-envelope" aria-hidden="true"></i> info@radiostansiya.az</a><a class="btn ghost" href="tel:+994709278737"><i class="fa-solid fa-phone" aria-hidden="true"></i> +994709278737</a></div></div></div>
+ <div class="mx"><h3>${esc(t("specs"))}</h3>${rows?`<div class="tbl-w"><table><tbody>${rows}</tbody></table></div>`:`<div class="empty">${esc(t("noSpecs"))}</div>`}${vid?`<h3>${esc(t("video"))}</h3>${vid}`:""}</div>`;
+ $("#modal").dataset.imgs=JSON.stringify(imgs);$("#modal").dataset.id=id;
+ $("#ov").classList.add("show");document.body.style.overflow="hidden";$("#modal .x").focus();
+}
+function closeModal(){$("#ov").classList.remove("show");$("#modal").innerHTML="";document.body.style.overflow="";if(lastFocus&&lastFocus.focus)lastFocus.focus()}
+let io;function observe(){if(!io)io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.08});$$(".rv:not(.in)").forEach(e=>io.observe(e))}
+function renderAll(){applyStatic();renderHero();renderCatalog();renderCmp();if($("#ov").classList.contains("show")&&$("#modal").dataset.id)openModal($("#modal").dataset.id);if(document.body.classList.contains("am"))renderAdmin();observe()}
+
+/* ============ ADMIN ============ */
+const blank=()=>({id:"m"+Date.now().toString(36),brand:"",name:"",group:"dmr",order:(Math.max(0,...S.models.map(m=>m.order||0))+10),active:true,desc:{az:"",ru:"",en:""},images:[],specs:[],video:"",source:"",_new:true});
+const clone=o=>JSON.parse(JSON.stringify(o));
+const fe=e=>{const c=(e&&e.code)||"";if(c.includes("invalid-credential")||c.includes("wrong-password")||c.includes("user-not-found")||c.includes("invalid-email"))return t("aBadCred");if(c.includes("permission")||c.includes("unauthorized"))return t("aDenied");return t("aErr")};
+function cleanModel(m){return{id:m.id,brand:String(m.brand||"").trim(),name:String(m.name||"").trim(),group:m.group==="ltd"?"ltd":"dmr",order:+m.order||0,active:m.active!==false,
+ desc:Object.fromEntries(LANGS.map(l=>[l,String((m.desc||{})[l]||"").trim()])),images:(m.images||[]).map(safeUrl).filter(Boolean),video:safeUrl(m.video),source:safeUrl(m.source)||String(m.source||"").trim().slice(0,500),
+ specs:(m.specs||[]).map(s=>({name:Object.fromEntries(LANGS.map(l=>[l,String((s.name||{})[l]||"").trim()])),val:Object.fromEntries(LANGS.map(l=>[l,String((s.val||{})[l]||"").trim()]))})).filter(s=>LANGS.some(l=>s.name[l]||s.val[l]))}}
+async function ensureSeed(){if(S.dbCount>0||!S.fb)return;const b=S.fb.batch();mkDef().forEach(m=>b.set(S.fb.d("radios",m.id),m));await b.commit()}
+const lf=(label,path,val,tag="input",extra="")=>`<div class="fld"><label>${esc(label)}</label><${tag} data-f="${path}" ${tag==="input"?`value="${esc(val)}"`:""} ${extra}>${tag==="textarea"?esc(val):""}</${tag}></div>`;
+function renderAdmin(){
+ const root=$("#admRoot");
+ if(S.fbErr){root.innerHTML=`<div class="panel">${esc(t("aNoFb"))}</div>${back()}`;return}
+ if(!S.fb){root.innerHTML=`<div class="panel"><i class="fa-solid fa-spinner fa-spin"></i></div>`;return}
+ if(!S.user){root.innerHTML=`<div class="panel" style="max-width:420px;margin:0 auto"><h2>${esc(t("aLogin"))}</h2><div class="fld"><label for="lgM">${esc(t("aMail"))}</label><input id="lgM" type="email" autocomplete="username"></div><div class="fld"><label for="lgP">${esc(t("aPass"))}</label><input id="lgP" type="password" autocomplete="current-password"></div><p id="lgE" class="muted" role="alert"></p><button class="btn" data-act="login">${esc(t("aIn"))}</button> <a class="btn ghost" href="#home" data-nav="home">${esc(t("aSite"))}</a></div>`;
+  $("#lgP").onkeydown=e=>{if(e.key==="Enter")doLogin()};return}
+ if(!S.isAdmin){root.innerHTML=`<div class="panel"><p>${esc(t("aNoAcc"))}</p><p class="muted">UID: ${esc(S.user.uid)}</p><button class="btn" data-act="logout">${esc(t("aOut"))}</button></div>`;return}
+ const bar=`<div class="panel" style="display:flex;gap:10px;flex-wrap:wrap;align-items:center"><b style="flex:1;overflow-wrap:anywhere">${esc(S.user.email)}</b><a class="btn sm ghost" href="#home" data-nav="home">${esc(t("aSite"))}</a><button class="btn sm ghost" data-act="logout">${esc(t("aOut"))}</button></div><div class="tabs">${[["dash","aDash"],["hero","aHero"],["models","aModels"]].map(([k,l])=>`<button class="btn sm ghost ${S.tab===k?"on":""}" data-act="tab" data-id="${k}">${esc(t(l))}</button>`).join("")}</div>`;
+ let body="";
+ if(S.tab==="dash")body=`<div class="dash"><button data-act="tab" data-id="hero"><i class="fa-solid fa-film" aria-hidden="true"></i><h3>${esc(t("aHero"))}</h3></button><button data-act="tab" data-id="models"><i class="fa-solid fa-walkie-talkie" aria-hidden="true"></i><b>${S.models.length}</b>${esc(t("aTot"))} · ${S.models.filter(m=>m.active!==false).length} ${esc(t("aStat"))}</button></div>`;
+ else if(S.tab==="hero")body=heroForm();
+ else body=S.edit?modelForm():modelList();
+ root.innerHTML=bar+body;
+}
+const back=()=>`<a class="btn ghost" href="#home" data-nav="home">${esc(t("aSite"))}</a>`;
+function heroForm(){const h=S.heroEdit||(S.heroEdit=clone(S.hero||{url:"",poster:"",title:{},desc:{}}));
+ return `<div class="panel"><h2>${esc(t("aHero"))}</h2>${lf(t("aVUrl"),"h.url",h.url||"")}${lf(t("aPoster"),"h.poster",h.poster||"")}<div class="fld"><label>${esc(t("aUp"))} (${esc(t("aPoster"))})</label><input type="file" accept="image/*" data-up="poster"></div>
+ ${LANGS.map(l=>lf(t("aTitle")+" "+l.toUpperCase(),"h.title."+l,(h.title||{})[l]||"")).join("")}${LANGS.map(l=>lf(t("aDesc")+" "+l.toUpperCase(),"h.desc."+l,(h.desc||{})[l]||"","textarea")).join("")}
+ <button class="btn" data-act="saveHero">${esc(t("aSave"))}</button> <button class="btn danger" data-act="delHero">${esc(t("aResetHero"))}</button></div>`}
+function modelList(){
+ const all=[...S.models].sort((a,b)=>(a.order||0)-(b.order||0));
+ return `<div class="panel"><div style="display:flex;gap:10px;flex-wrap:wrap;margin-bottom:10px"><button class="btn" data-act="newM"><i class="fa-solid fa-plus" aria-hidden="true"></i> ${esc(t("aNew"))}</button>${S.dbCount===0?`<button class="btn ghost" data-act="seed">${esc(t("aSeed"))}</button>`:""}</div>${S.dbCount===0?`<p class="muted">${esc(t("aLoadDb"))}</p>`:""}
+ ${["ltd","dmr"].map(g=>`<h3 style="margin:14px 0 4px"><span class="badge">${g.toUpperCase()}</span></h3>${all.filter(m=>m.group===g).map(m=>`<div class="arow"><div class="nm ${m.active===false?"off":""}"><b>${esc(m.brand)} ${esc(m.name)}</b></div>
+ <button class="btn sm ghost" data-act="mv" data-id="${esc(m.id)}" data-d="-1" aria-label="${esc(t("aMoveUp"))}"><i class="fa-solid fa-arrow-up" aria-hidden="true"></i></button><button class="btn sm ghost" data-act="mv" data-id="${esc(m.id)}" data-d="1" aria-label="${esc(t("aMoveDn"))}"><i class="fa-solid fa-arrow-down" aria-hidden="true"></i></button>
+ <button class="btn sm ghost" data-act="tog" data-id="${esc(m.id)}" aria-label="${esc(t("aOnOff"))}"><i class="fa-solid ${m.active===false?"fa-eye-slash":"fa-eye"}" aria-hidden="true"></i></button>
+ <button class="btn sm" data-act="editM" data-id="${esc(m.id)}">${esc(t("aEdit"))}</button><button class="btn sm danger" data-act="delM" data-id="${esc(m.id)}" aria-label="${esc(t("aDel"))}"><i class="fa-solid fa-trash" aria-hidden="true"></i></button></div>`).join("")}`).join("")}</div>`}
+function specRows(){return (S.edit.specs||[]).map((s,i)=>`<div class="spec"><div class="row2">${LANGS.map(l=>lf(t("aSName")+" "+l.toUpperCase(),`s.${i}.name.${l}`,(s.name||{})[l]||"")).join("")}</div><div class="row2">${LANGS.map(l=>lf(t("aSVal")+" "+l.toUpperCase(),`s.${i}.val.${l}`,(s.val||{})[l]||"")).join("")}</div>
+ <button class="btn sm ghost" data-act="sUp" data-i="${i}" aria-label="${esc(t("aMoveUp"))}"><i class="fa-solid fa-arrow-up"></i></button> <button class="btn sm ghost" data-act="sDn" data-i="${i}" aria-label="${esc(t("aMoveDn"))}"><i class="fa-solid fa-arrow-down"></i></button> <button class="btn sm danger" data-act="sDel" data-i="${i}">${esc(t("aRm"))}</button></div>`).join("")}
+function imgRows(){return `<div class="imgs">${(S.edit.images||[]).map((u,i)=>`<div><img src="${esc(safeUrl(u))}" alt="" loading="lazy">${i===0?`<b>${esc(t("aMain2"))}</b>`:`<button class="btn sm ghost" data-act="iMain" data-i="${i}">${esc(t("aMain"))}</button>`}<button class="btn sm danger" data-act="iDel" data-i="${i}">${esc(t("aRm"))}</button></div>`).join("")}</div>`}
+function modelForm(){const m=S.edit;
+ return `<div class="panel"><h2>${esc(m._new?t("aNew"):t("aEdit"))}</h2><div class="row2">${lf(t("brand"),"m.brand",m.brand)}${lf(t("model"),"m.name",m.name)}
+ <div class="fld"><label>${esc(t("group"))}</label><select data-f="m.group"><option value="ltd" ${m.group==="ltd"?"selected":""}>LTD</option><option value="dmr" ${m.group==="dmr"?"selected":""}>DMR</option></select></div>${lf(t("aOrder"),"m.order",m.order,"input",'type="number"')}</div>
+ <div class="fld"><label><input type="checkbox" data-f="m.active" ${m.active!==false?"checked":""} style="width:auto"> ${esc(t("aActive"))}</label></div>
+ ${LANGS.map(l=>lf(t("aDesc")+" "+l.toUpperCase(),"m.desc."+l,(m.desc||{})[l]||"","textarea")).join("")}
+ <h3>${esc(t("aImgs"))}</h3><div id="imgBox">${imgRows()}</div><div class="fld"><label>${esc(t("aUp"))}</label><input type="file" accept="image/*" multiple data-up="model"></div><div class="fld"><label>${esc(t("aImgUrl"))}</label><div style="display:flex;gap:8px"><input id="newImgUrl" placeholder="https://"><button class="btn sm" data-act="iAdd">${esc(t("aAdd"))}</button></div></div>
+ ${lf(t("aVid"),"m.video",m.video||"")}${lf(t("aSrc"),"m.source",m.source||"")}
+ <h3>${esc(t("aSpecs"))}</h3><div id="specBox">${specRows()}</div><button class="btn sm ghost" data-act="sAdd"><i class="fa-solid fa-plus" aria-hidden="true"></i> ${esc(t("aAddSpec"))}</button>
+ <div style="margin-top:18px;display:flex;gap:10px;flex-wrap:wrap"><button class="btn" data-act="saveM">${esc(t("aSave"))}</button><button class="btn ghost" data-act="cancelM">${esc(t("aCancel"))}</button></div></div>`}
+async function doLogin(){const e=$("#lgE");e.textContent="";try{await S.fb.login($("#lgM").value.trim(),$("#lgP").value)}catch(x){e.textContent=fe(x)}}
+function setPath(root,path,val){const p=path.split(".");let o=root;for(let i=0;i<p.length-1;i++){o=o[p[i]]=o[p[i]]||{}}o[p[p.length-1]]=val}
+document.addEventListener("input",e=>{const f=e.target.dataset&&e.target.dataset.f;if(!f)return;const v=e.target.type==="checkbox"?e.target.checked:e.target.value;
+ if(f.startsWith("m.")&&S.edit)setPath(S.edit,f.slice(2),f.endsWith(".order")||f==="m.order"?v:v);
+ else if(f.startsWith("s.")&&S.edit){const[,i,k,l]=f.split(".");const s=S.edit.specs[+i];(s[k]=s[k]||{})[l]=v}
+ else if(f.startsWith("h.")&&S.heroEdit)setPath(S.heroEdit,f.slice(2),v)});
+document.addEventListener("change",async e=>{const up=e.target.dataset&&e.target.dataset.up;if(!up||!S.fb)return;
+ const files=[...e.target.files];if(!files.length)return;toast(t("aUploading"));
+ try{for(const f of files){if(!f.type.startsWith("image/")||f.size>5*1024*1024)throw{code:"bad"};const url=await S.fb.upload(`radios/${up==="model"?S.edit.id:"hero"}/${Date.now()}_${f.name.replace(/[^\w.-]/g,"_")}`,f);
+  if(up==="model"){S.edit.images.push(url)}else S.heroEdit.poster=url}
+  toast(t("aSaved"));renderAdmin()}catch(x){toast(fe(x))}});
+async function act(a,b){
+ try{switch(a){
+ case"login":return doLogin();
+ case"logout":return S.fb.logout();
+ case"tab":S.tab=b.dataset.id;S.edit=null;S.heroEdit=null;return renderAdmin();
+ case"newM":S.edit=blank();return renderAdmin();
+ case"editM":S.edit=clone(S.models.find(m=>m.id===b.dataset.id));S.edit.specs=S.edit.specs||[];S.edit.images=S.edit.images||[];S.edit.desc=S.edit.desc||{};return renderAdmin();
+ case"cancelM":S.edit=null;return renderAdmin();
+ case"sAdd":S.edit.specs.push({name:{az:"",ru:"",en:""},val:{az:"",ru:"",en:""}});return $("#specBox").innerHTML=specRows();
+ case"sDel":S.edit.specs.splice(+b.dataset.i,1);return $("#specBox").innerHTML=specRows();
+ case"sUp":case"sDn":{const i=+b.dataset.i,j=a==="sUp"?i-1:i+1,s=S.edit.specs;if(j<0||j>=s.length)return;[s[i],s[j]]=[s[j],s[i]];return $("#specBox").innerHTML=specRows()}
+ case"iAdd":{const u=safeUrl($("#newImgUrl").value);if(!u)return toast(t("aBadUrl"));S.edit.images.push(u);return $("#imgBox").innerHTML=imgRows()}
+ case"iDel":S.edit.images.splice(+b.dataset.i,1);return $("#imgBox").innerHTML=imgRows();
+ case"iMain":{const[x]=S.edit.images.splice(+b.dataset.i,1);S.edit.images.unshift(x);return $("#imgBox").innerHTML=imgRows()}
+ case"saveM":{const m=cleanModel(S.edit);if(!m.brand||!m.name)return toast(t("aNeed"));
+  for(const k of["video"]){if(S.edit[k]&&S.edit[k].trim()&&!safeUrl(S.edit[k]))return toast(t("aBadUrl"))}
+  b.disabled=true;await ensureSeed();await S.fb.set("radios",m.id,m);S.edit=null;toast(t("aSaved"));return renderAdmin()}
+ case"delM":{const m=S.models.find(x=>x.id===b.dataset.id);if(!confirm(`${m.brand} ${m.name} — ${t("aConfirm")}`))return;await ensureSeed();await S.fb.del("radios",m.id);return toast(t("aDeleted"))}
+ case"tog":{const m=clone(S.models.find(x=>x.id===b.dataset.id));m.active=m.active===false;await ensureSeed();await S.fb.set("radios",m.id,cleanModel(m));return}
+ case"mv":{const m=S.models.find(x=>x.id===b.dataset.id),l=S.models.filter(x=>x.group===m.group).sort((a,b)=>(a.order||0)-(b.order||0)),i=l.indexOf(m),j=i+ +b.dataset.d;if(j<0||j>=l.length)return;[l[i],l[j]]=[l[j],l[i]];
+  await ensureSeed();const bt=S.fb.batch();l.forEach((x,k)=>bt.set(S.fb.d("radios",x.id),cleanModel({...x,order:(k+1)*10})));return bt.commit()}
+ case"seed":await ensureSeed();return toast(t("aSeeded"));
+ case"saveHero":{const h=S.heroEdit;if(h.url&&!safeUrl(h.url)||h.poster&&!safeUrl(h.poster))return toast(t("aBadUrl"));
+  const o={url:safeUrl(h.url),poster:safeUrl(h.poster),title:Object.fromEntries(LANGS.map(l=>[l,String((h.title||{})[l]||"").trim()])),desc:Object.fromEntries(LANGS.map(l=>[l,String((h.desc||{})[l]||"").trim()]))};
+  await S.fb.set("settings","hero",o);S.heroEdit=null;return toast(t("aSaved"))}
+ case"delHero":if(!confirm(t("aConfirm")))return;await S.fb.del("settings","hero");S.heroEdit=null;return toast(t("aDeleted"))}
+ }catch(x){console.warn(x);toast(fe(x));if(b)b.disabled=false}
+}
+/* ============ GLOBAL EVENTS ============ */
+document.addEventListener("click",e=>{
+ const n=e.target.closest("[data-nav]");if(n){e.preventDefault();route(n.dataset.nav);$("#nav").classList.remove("open");return}
+ if(e.target.closest("#admLink")){e.preventDefault();route("admin");return}
+ const l=e.target.closest("[data-lang]");if(l){S.lang=l.dataset.lang;sv("rb_lang",S.lang);renderAll();return}
+ const b=e.target.closest("[data-act]");
+ if(e.target===$("#ov")){closeModal();return}
+ if(!b)return;const a=b.dataset.act;
+ if(a==="open")openModal(b.dataset.id);
+ else if(a==="close")closeModal();
+ else if(a==="thumb"){const im=JSON.parse($("#modal").dataset.imgs)[+b.dataset.i];$("#mimg").innerHTML=`<img src="${esc(im)}" alt="">`;$$("#modal .thumbs button").forEach(x=>x.classList.toggle("on",x===b))}
+ else if(a==="play")startVideo(b.closest(".vwrap"));
+ else if(a==="tcmp"){const id=b.dataset.id,i=S.cmp.indexOf(id);if(i>=0)S.cmp.splice(i,1);else if(S.cmp.length>=4)return toast(t("cmpMax"));else S.cmp.push(id);renderCatalog();renderCmp()}
+ else if(a==="clrcmp"){S.cmp=[];renderCatalog();renderCmp()}
+ else if(a==="gocmp")route("compare");
+ else act(a,b);
+});
+document.addEventListener("keydown",e=>{
+ if(!$("#ov").classList.contains("show"))return;
+ if(e.key==="Escape")closeModal();
+ if(e.key==="Tab"){const f=$$("#modal a[href],#modal button,#modal [tabindex]").filter(x=>!x.disabled&&x.offsetParent);if(!f.length)return;const a=f[0],z=f[f.length-1];if(e.shiftKey&&document.activeElement===a){e.preventDefault();z.focus()}else if(!e.shiftKey&&document.activeElement===z){e.preventDefault();a.focus()}}});
+$("#themeBtn").onclick=()=>{S.theme=S.theme==="dark"?"light":"dark";sv("rb_theme",S.theme);applyStatic()};
+$("#burger").onclick=()=>$("#nav").classList.toggle("open");
+function route(id){
+ const adm=id==="admin";document.body.classList.toggle("am",adm);
+ if(adm){renderAdmin();scrollTo(0,0)}else{const go=()=>{const el=document.getElementById(id)||$("#home");el.scrollIntoView({behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth"})};requestAnimationFrame(go)}
+ history.replaceState(null,"","#"+id);
+}
+const spy=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)$$("nav a").forEach(a=>a.classList.toggle("on",a.dataset.nav===e.target.id))}),{rootMargin:"-40% 0px -55% 0px"});
+["home","catalog","compare","contact"].forEach(i=>spy.observe(document.getElementById(i)));
+/* ============ FIREBASE ============ */
+(async()=>{try{
+ const B="https://www.gstatic.com/firebasejs/10.14.1/";
+ const [A,F,U,ST]=await Promise.all([import(B+"firebase-app.js"),import(B+"firebase-firestore.js"),import(B+"firebase-auth.js"),import(B+"firebase-storage.js")]);
+ const app=A.initializeApp(FB),db=F.getFirestore(app),auth=U.getAuth(app),store=ST.getStorage(app);
+ S.fb={d:(c,i)=>F.doc(db,c,i),set:(c,i,v)=>F.setDoc(F.doc(db,c,i),v),del:(c,i)=>F.deleteDoc(F.doc(db,c,i)),batch:()=>F.writeBatch(db),
+  login:(m,p)=>U.signInWithEmailAndPassword(auth,m,p),logout:()=>U.signOut(auth),
+  upload:async(path,file)=>{const r=ST.ref(store,path);await ST.uploadBytes(r,file,{contentType:file.type});return ST.getDownloadURL(r)}};
+ F.onSnapshot(F.collection(db,"radios"),snap=>{const l=snap.docs.map(d=>({...d.data(),id:d.id}));S.dbCount=l.length;S.models=l.length?l:mkDef();renderAll()},err=>{console.warn("Firestore radios:",err.code);S.models=mkDef();S.dbCount=0;renderAll()});
+ F.onSnapshot(F.doc(db,"settings","hero"),d=>{S.hero=d.exists()?d.data():null;renderHero()},err=>console.warn("Firestore hero:",err.code));
+ U.onAuthStateChanged(auth,async u=>{S.user=u;S.isAdmin=false;if(u){try{S.isAdmin=(await F.getDoc(F.doc(db,"admins",u.uid))).exists()}catch(e){}}if(document.body.classList.contains("am"))renderAdmin()});
+ if(document.body.classList.contains("am"))renderAdmin();
+}catch(e){console.warn("Firebase:",e);S.fbErr=e.message;if(document.body.classList.contains("am"))renderAdmin()}})();
+/* ============ INIT ============ */
+$("#yr").textContent=new Date().getFullYear();
+renderAll();
+const h0=location.hash.slice(1);if(h0==="admin")route("admin");
+</script>
+</body>
+</html>
