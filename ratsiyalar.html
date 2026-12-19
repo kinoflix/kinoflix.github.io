@@ -261,7 +261,7 @@ function applyStatic(){
   $$("[data-i18n]").forEach(e=>e.textContent=t(e.dataset.i18n));
   $$("[data-i18n-aria]").forEach(e=>e.setAttribute("aria-label",t(e.dataset.i18nAria)));
   $$("[data-lang]").forEach(b=>{b.classList.toggle("on",b.dataset.lang===S.lang);b.setAttribute("aria-pressed",b.dataset.lang===S.lang)});
-  $("#themeBtn i").className="fa-solid "+(S.theme==="dark"?"fa-sun":"fa-moon");
+  $("#themeBtn i").className=S.theme==="dark"?"fa-regular fa-sun":"fa-solid fa-moon";
 }
 function renderHero(){
   const h=S.hero||{},title=tr(h.title)||t("heroTitle"),desc=tr(h.desc)||t("heroDesc");
